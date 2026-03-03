@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brittox - R Analysis & Publications</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+            padding: 40px;
+        }
+        h1 {
+            color: #333;
+            margin-bottom: 10px;
+            text-align: center;
+        }
+        .subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 30px;
+        }
+        .section {
+            margin-top: 30px;
+        }
+        .section h2 {
+            color: #333;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #667eea;
+            padding-bottom: 10px;
+        }
+        .publication-item {
+            background: #f8f9fa;
+            padding: 20px;
+            margin-bottom: 15px;
+            border-left: 4px solid #667eea;
+            border-radius: 5px;
+            transition: transform 0.2s;
+        }
+        .shiny-item {
+            border-left-color: #764ba2;
+        }
+        .publication-item:hover {
+            transform: translateX(5px);
+        }
+        .publication-item h3 {
+            color: #667eea;
+            margin-bottom: 8px;
+        }
+        .shiny-item h3 {
+            color: #764ba2;
+        }
+        .publication-item p {
+            color: #666;
+            margin-bottom: 10px;
+            font-size: 14px;
+        }
+        .publication-item a {
+            display: inline-block;
+            background: #667eea;
+            color: white;
+            padding: 8px 16px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 14px;
+            transition: background 0.2s;
+        }
+        .shiny-item a {
+            background: #764ba2;
+        }
+        .publication-item a:hover {
+            background: #764ba2;
+        }
+        .shiny-item a:hover {
+            background: #667eea;
+        }
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            color: #999;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>👋 Welcome to Brittox's R Analysis Hub</h1>
+        <p class="subtitle">Statistical analysis, data visualization & interactive apps</p>
+        
+        <div class="section">
+            <h2>📊 R-pubs Publications</h2>
+            
+            <div class="publication-item">
+                <h3>Project</h3>
+                <p>Explore my latest R analysis and insights.</p>
+                <a href="https://rpubs.com/brittox/project" target="_blank">Read on RPubs →</a>
+            </div>
+            
+            <div class="publication-item">
+                <h3>Publication 1345687</h3>
+                <p>In-depth statistical analysis and visualization.</p>
+                <a href="https://rpubs.com/brittox/1345687" target="_blank">Read on RPubs →</a>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>🚀 Shiny Apps</h2>
+            
+            <div class="publication-item shiny-item">
+                <h3>Lab3</h3>
+                <p>Interactive R Shiny application for data exploration and analysis.</p>
+                <a href="https://brittox.shinyapps.io/Lab3/" target="_blank">Launch Shiny App →</a>
+            </div>
+        </div>
+        
+        <footer>
+            <p>© 2026 Brittox | <a href="https://github.com/Brittox-git" style="color: #667eea;">GitHub Profile</a></p>
+        </footer>
+    </div>
+</body>
+</html>
